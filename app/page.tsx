@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <Navbar />
 
-      <main className="flex items-center justify-center relative z-10 h-[calc(100vh-140px)] text-center px-4">
+      <main className="flex items-center justify-center relative z-10 h-[calc(100vh-70px)] text-center px-4">
         <div>
           <h1
             className="text-white pixel-text-glow mb-8 
