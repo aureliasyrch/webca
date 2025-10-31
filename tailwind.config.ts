@@ -11,10 +11,9 @@ export default {
         "pixel-dark-blue": "#060047",
         "pixel-dark-pink": "#B3005E",
         "pixel-medium-pink": "#E90064",
-        "pixel-light-pink": "#FF5F9E", // Saya perbaiki typo 'ff5fge'
+        "pixel-light-pink": "#FF5F9E",
       },
       fontFamily: {
-        // Kita akan membuat 'font-pixel' sebagai class
         pixel: ["var(--font-pixel)", "cursive"],
       },
       boxShadow: {

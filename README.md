@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<!-- This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
@@ -33,4 +33,33 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details. -->
+
+# 👾 WebCA (Proyek Cyber Academy)
+
+Ini adalah repository untuk proyek landing page **Cyber Academy**. Dibuat dengan Next.js, TypeScript, dan Tailwind CSS dengan tema pixel/cyberpunk yang kuat.
+
+## 🚀 Tumpukan Teknologi (Tech Stack)
+
+Proyek ini dibangun menggunakan teknologi modern. Pastikan Anda terbiasa dengan dasar-dasarnya:
+
+- **[Next.js](https://nextjs.org)** (App Router)
+- **[React](https://react.dev)**
+- **[TypeScript](https://www.typescriptlang.org)**
+- **[Tailwind CSS](https://tailwindcss.com)** (Konfigurasi kustom)
+- **[Framer Motion](https://www.framer.com/motion)** (Untuk animasi)
+- **Font:** [Press Start 2P](https://fonts.google.com/specimen/Press_Start_2P)
+
+---
+
+## 🎮 Memulai (Untuk Kolaborator)
+
+Ini adalah panduan agar (teman-teman) bisa menjalankan proyek ini di komputer lokal ini.
+
+### 1. Clone Repository
+
+Pertama, _clone_ repository ini ke komputer Anda:
+
+```bash
+git clone [https://github.com/aureliasyrch/webca.git](https://github.com/aureliasyrch/webca.git)
+```

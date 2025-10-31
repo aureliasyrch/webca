@@ -5,7 +5,7 @@ import "./globals.css";
 const pressStart2P = Press_Start_2P({
   weight: "400",
   subsets: ["latin"],
-  variable: "--font-pixel", // Ini akan membuat CSS variable
+  variable: "--font-pixel",
 });
 
 export const metadata: Metadata = {
